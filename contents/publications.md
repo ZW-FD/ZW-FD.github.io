@@ -1,22 +1,17 @@
-#### Dissertation
+#### Working Papers
 
-- <strong>Ansel Chau</strong>: Identification and Prediction of Corporate Debt Default Factors from the Perspective of Machine Learning. 
+- **Ansel Chau** (Sole Author). **"An Empirical Study on the Accuracy of Analysts' Long-term Earnings Forecasts."** *(Language: English | Status: Manuscript Completed, Ready for Submission)*
+  <br>**Abstract:** This study employs a suite of advanced machine learning algorithms to examine the accuracy and determinants of analysts' long-term earnings forecasts for Chinese A-share listed companies. The findings reveal that while financial analysts outperform traditional statistical models over short horizons, their forecasting accuracy deteriorates substantially over longer horizons. Corporate financial fundamentals emerge as the primary determinant of forecast accuracy, whereas the explanatory power of non-financial factors and analyst-specific attributes strengthens progressively over longer forecast windows, particularly within cyclical industries.
 
-<strong>Abstract</strong> This study addresses the challenges of bond default prediction in China's unique credit bond market. I constructs a machine learning-based early warning model using 76 financial indicators and eight algorithms, including Lasso, Random Forest (RF), and neural networks. My findings indicate that the RF model demonstrated superior performance, achieving 99% out-of-sample accuracy and 97% AUC, with profitability and operating capacity identified as the most critical risk factors. This research highlight the effectiveness of non-parametric models in capturing China-specific market dynamics and provide a robust framework for default risk assessment.‌
+- **Ansel Chau** (Sole Author). **"Returns on Pre-IPO Investments in China."** *(Language: Chinese | Status: Manuscript Completed, Ready for Submission)*
+  <br>**Abstract:** This study investigates the returns to Pre-IPO investments following China's registration-based IPO system reform. The results show that although overall Pre-IPO investment returns have moderated, they remain economically substantial. Methodologically, this paper innovatively decomposes total Pre-IPO returns into primary-market listing gains and secondary-market capital gains. Primary-market returns are predominantly driven by successful listing approval, whereas secondary-market returns are considerably lower and are mainly associated with firm profitability (negatively) and solvency (positively).
 
+- **Ansel Chau** (Sole Author). **"The Drivers and Outcomes of Pre-listing Equity Incentives: Evidence from China's Growth Enterprise Market."** *(Language: Chinese | Status: Manuscript Completed, Ready for Submission)*
+  <br>**Abstract:** This paper investigates the motivations and economic consequences of pre-listing equity incentives among firms listed on China's Growth Enterprise Market (ChiNext). The findings indicate that high-growth firms characterized by stringent cost control and younger workforces are significantly more likely to adopt pre-listing equity incentive plans. These incentives substantially enhance pre-listing operating performance and attract greater investor attention. However, the positive effects of such plans are attenuated by private equity (PE) backing and strategic emerging industry status.
 
+---
 
-#### Working Paper
+#### Master's Dissertation
 
-- <strong>Ansel Chau</strong>: An Empirical Study on the Accuracy of Analysts' Long-term Earnings Forecast. 
-
-<strong>Abstract</strong> This study employs a suite of advanced machine learning algorithms to examines the accuracy and influencing factors of analysts' long-term earnings forecasts for Chinese A-share companies. The findings reveal that analysts outperform statistical models in short-term but exhibit suboptimal performance in long-term forecast. Corporate financial characteristics emerge as the most influential factor affecting forecast accuracy, while the impact of non-financial characteristics and analyst-specific attributes gradually strengthens over time, particularly in cyclical industries.
-
-- <strong>Ansel Chau</strong>: Returns on Pre-IPO Investments in China. 
-
-<strong>Abstract</strong> The study examines Pre-IPO investment returns in China's stock issuance registration system reform, finding that Pre-IPO investment still yields considerable returns, though decreasing. The study innovatively decomposes the returns of Pre-IPO investment into the listing gains from the primary market and the capital gains from the secondary market. Primary market returns driven by successful listing, while secondary market returns are much lower and primarily related to profitability (negative impact) and solvency (positive impact).
-
-- <strong>Ansel Chau</strong>: The Drivers and Outcomes of Pre-listing Equity Incentives: Evidence from China's Growth Enterprise Market. 
-
-<strong>Abstract</strong> This paper investigates the motivations and effects of pre-listing equity incentives in Chinese Growth Enterprise Market-listed companies. The finding indicate that high-growth firms with strong cost control and younger workforces are more likely to adopt such incentives, which significantly enhance pre-listing performance and attracting investor attention. However, private equity participation and strategic emerging industry status may weaken the impact of these incentives.
-
+- **Ansel Chau**. **"Identification and Prediction of Corporate Debt Default Factors from the Perspective of Machine Learning."** *(Fudan University, 2023)*
+  <br>**Abstract:** This study addresses the challenges of corporate bond default prediction within China's credit bond market. I construct a machine learning-based early warning framework utilizing 76 financial indicators across eight algorithms, including Lasso, Random Forest (RF), and neural networks. Empirical results demonstrate that the Random Forest model achieves superior predictive performance, attaining 99% out-of-sample accuracy and an AUC of 0.97, with profitability and operating efficiency identified as the most critical risk predictors. This research highlights the efficacy of non-parametric machine learning models in capturing China-specific credit market dynamics and provides a robust framework for corporate default risk assessment.
