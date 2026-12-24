@@ -4,7 +4,7 @@ Prior to my doctoral application, I gained extensive research assistant (RA) and
 
 #### Contact
 * **Email:** ansel_chau@outlook.com
-* **GitHub:** [https://github.com](https://github.com)
+* **GitHub:** [https://github.com/zw-fd](https://github.com/zw-fd)
 
 #### Education
 * **Master of Finance**, Fudan University, 2019–2023 *(Supervisor: Prof. Hongzhong Liu)*
