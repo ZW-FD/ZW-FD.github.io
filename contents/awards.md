@@ -12,5 +12,6 @@
 #### Athletics & Volunteering
 
 - **National First-Level Amateur Marathon Athlete** *(Chinese Athletics Association)*, 2025.
-- **Third Place**, Hengyang City Football Competition.
 - **Outstanding Volunteer**, Fudan University, 2020–2021 *(and Enactus, Nanjing Agricultural University)*.
+- **Third Place**, Hengyang City Football Competition.
+
